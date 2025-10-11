@@ -1,6 +1,6 @@
 pkgname=libunistring
-pkgver=1.3
-pkgrel=1
+pkgver=1.4.1
+pkgrel=2
 pkgdesc="Library for manipulating Unicode strings and C strings"
 arch=('x86_64')
 url="https://www.gnu.org/software/libunistring/"
@@ -10,7 +10,7 @@ license=(
 )
 depends=('glibc')
 source=(https://ftp.gnu.org/gnu/${pkgname}/${pkgname}-${pkgver}.tar.xz)
-sha256sums=(f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527)
+sha256sums=(67d88430892527861903788868c77802a217b0959990f7449f2976126a307763)
 
 build() {
     cd ${pkgname}-${pkgver}
